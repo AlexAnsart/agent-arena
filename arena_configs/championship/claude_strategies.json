@@ -1,0 +1,97 @@
+{
+  "team": "claude",
+  "slots": [
+    {
+      "slot": 1,
+      "slot_role": "Brawler",
+      "kit_note": "Mixed iron/diamond armor (diamond helm & chest), diamond sword — close-range fighter.",
+      "strategies": [
+        {
+          "id": "sword",
+          "desc": "Rush the lowest-HP enemy; use shield to block incoming arrows and crossbow bolts; peel for allies if they drop below half HP. Prioritize enemies already engaged with teammates."
+        },
+        {
+          "id": "hybrid",
+          "desc": "Default safe pick: open with bow fire to chip HP, close to melee when enemy is below 15 HP or when outnumbered at range. Switch to potion if two enemies are clustered within 4 blocks."
+        },
+        {
+          "id": "potion",
+          "desc": "Use slowness splash first to lock down a fleeing or kiting enemy, then follow with two harming splashes. Finish with sword if target survives. Prioritize grouped enemies for splash efficiency."
+        },
+        {
+          "id": "crossbow",
+          "desc": "Pre-charge crossbow before engaging; fire at the nearest unshielded enemy. If target closes within 4 blocks, switch immediately to sword. Ideal opener before melee chaos begins."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "slot_role": "Ranger",
+      "kit_note": "Mixed iron/diamond armor (iron helm & chest, diamond legs & boots), iron sword — weakest melee, best for range/disruption.",
+      "strategies": [
+        {
+          "id": "bow",
+          "desc": "Maintain 15–25 block gap at all times; strafe laterally to avoid return fire. Focus arrows on the highest-threat enemy (lowest armor or highest damage output). Retreat if any enemy closes within 10 blocks."
+        },
+        {
+          "id": "snowball",
+          "desc": "Spam snowballs to knock enemies off ledges, into lava, or away from allies. Prioritize enemies near arena edges or hazards. Use as a gap-opener if an enemy rushes you — buy time for allies to engage."
+        },
+        {
+          "id": "crossbow",
+          "desc": "Pre-charge and fire at the most exposed enemy. Reposition after each shot to avoid being pinned. If an enemy closes in, switch to snowball knockback to create distance rather than trading iron-sword melee hits."
+        },
+        {
+          "id": "hybrid",
+          "desc": "Stay at bow range by default; use potions if two enemies cluster near you; fall back to crossbow if bow cooldown is active. Never initiate melee — iron sword is a last resort only."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "slot_role": "Demo",
+      "kit_note": "Mixed iron/diamond armor, diamond sword — demolitions specialist; full utility (TNT, crystals, potions, lava).",
+      "strategies": [
+        {
+          "id": "tnt",
+          "desc": "Approach the most stationary or distracted enemy (one already engaged with an ally). Place TNT 1 block away, ignite, and immediately flee 22+ blocks. Chain-detonate if multiple enemies are clustered. Do not use if allies are within blast radius."
+        },
+        {
+          "id": "crystal",
+          "desc": "Place End Crystal on obsidian adjacent to the highest-HP enemy; detonate with bow shot. Prioritize enemies that are stationary or cornered. Coordinate with Brawler (slot 1) to pin the target before detonating."
+        },
+        {
+          "id": "lava",
+          "desc": "Pour lava bucket directly at enemy feet when they are stationary, cornered, or distracted by an ally. Flee immediately after pouring. Ideal against melee-rushing enemies — forces them to disengage or take sustained fire damage."
+        },
+        {
+          "id": "potion",
+          "desc": "Slowness splash to root a fleeing or kiting enemy, then double harming splash. Finish with diamond sword if target survives. Excellent combo setup: slow the target so slot 1 Brawler can close in for the kill."
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "slot_role": "Flex",
+      "kit_note": "Mixed iron/diamond armor, diamond sword — adaptive commander. Any strategy is viable.",
+      "strategies": [
+        {
+          "id": "hybrid",
+          "desc": "Read the battlefield every tick: bow if outnumbered or enemies are spread out, potions if two enemies are within 6 blocks, melee if 1v1 and ally pressure is on the target. This is the default — switch only when a clear advantage is available."
+        },
+        {
+          "id": "sword",
+          "desc": "Commit to melee when an enemy is already slowed, burning, or engaged with another ally. Use shield to block ranged fire while closing. Focus the weakest enemy to create a numbers advantage quickly."
+        },
+        {
+          "id": "tnt",
+          "desc": "Use TNT opportunistically when an enemy is pinned or distracted by slot 1 or slot 3. Place, ignite, flee. Do not use if allies are within 5 blocks of the target. Best used as a finisher on low-HP grouped enemies."
+        },
+        {
+          "id": "potion",
+          "desc": "Slowness + double harming combo when enemies are grouped or a high-value target is exposed. Coordinate with Demo (slot 3) to avoid wasting both bots' potions on the same target simultaneously."
+        }
+      ]
+    }
+  ]
+}
