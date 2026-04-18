@@ -1,0 +1,49 @@
+{
+  "team": "gemini",
+  "slots": [
+    {
+      "slot": 1,
+      "slot_role": "Brawler",
+      "kit_note": "Mixed iron/diamond armor (diamond helm & chest), diamond sword — close-range fighter.",
+      "strategies": [
+        { "id": "sword", "desc": "Rush the weakest enemy; use shield to block arrows; peel if ally is low." },
+        { "id": "hybrid", "desc": "Default safe pick; switch to bow if outnumbered, melee when 1v1." },
+        "potion",
+        "crossbow"
+      ]
+    },
+    {
+      "slot": 2,
+      "slot_role": "Ranger",
+      "kit_note": "Mixed iron/diamond armor (iron helm & chest, diamond legs & boots), iron sword — weakest melee, best for range/disruption.",
+      "strategies": [
+        { "id": "bow", "desc": "Maintain distance, target enemies attacking allies." },
+        { "id": "crossbow", "desc": "Charge and fire rapidly, switch to snowball if enemies get too close." },
+        "snowball",
+        "hybrid"
+      ]
+    },
+    {
+      "slot": 3,
+      "slot_role": "Demo",
+      "kit_note": "Mixed iron/diamond armor, diamond sword — demolitions specialist; full utility (TNT, crystals, potions, lava).",
+      "strategies": [
+        { "id": "tnt", "desc": "Approach target, place TNT 1 block away, ignite, flee ~22 blocks." },
+        { "id": "crystal", "desc": "Place End Crystal on obsidian adjacent to enemy, detonate with bow." },
+        "potion",
+        "lava"
+      ]
+    },
+    {
+      "slot": 4,
+      "slot_role": "Flex",
+      "kit_note": "Mixed iron/diamond armor, diamond sword — adaptive commander. Any strategy is viable.",
+      "strategies": [
+        { "id": "hybrid", "desc": "Adaptive commander: bow > 12 blocks, potions if available, melee fallback." },
+        { "id": "sword", "desc": "Engage in melee if an ally needs help or an enemy is isolated." },
+        "tnt",
+        "potion"
+      ]
+    }
+  ]
+}
